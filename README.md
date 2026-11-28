@@ -65,16 +65,16 @@
 
 ```text
 💬 Programming Languages: 
-JavaScript               6 hrs 14 mins       ████████████░░░░░░░░░░░░░   48.02 % 
-Other                    2 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   22.27 % 
-Swift                    55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
-Markdown                 34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
-JSON                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 % 
+JavaScript               7 hrs 27 mins       █████████████░░░░░░░░░░░░   52.25 % 
+Other                    2 hrs 56 mins       █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
+Swift                    55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
+Markdown                 34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
+JSON                     31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
 
 💻 Operating System: 
-Mac                      12 hrs 59 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 16 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 28/11/2026 11:15:40 UTC
+ Last Updated on 28/11/2026 19:27:33 UTC
 <!--END_SECTION:waka-->
