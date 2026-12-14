@@ -65,14 +65,12 @@
 
 ```text
 💬 Programming Languages: 
-TypeScript               1 hr 30 mins        ███████████████░░░░░░░░░░   59.93 % 
-JSON                     31 mins             █████░░░░░░░░░░░░░░░░░░░░   20.63 % 
-Markdown                 29 mins             █████░░░░░░░░░░░░░░░░░░░░   19.44 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      2 hrs 30 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 
- Last Updated on 13/12/2026 07:15:34 UTC
+ Last Updated on 14/12/2026 00:25:32 UTC
 <!--END_SECTION:waka-->
